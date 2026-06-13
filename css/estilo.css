@@ -1,0 +1,73 @@
+/* ==========================
+   ESTILO GERAL
+========================== */
+
+body{
+    background-color:#f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==========================
+   MENU
+========================== */
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    font-size:18px;
+}
+
+/* ==========================
+   BANNER
+========================== */
+
+.p-5{
+    background: linear-gradient(135deg,#0d6efd,#5fa8ff);
+    color:white;
+}
+
+.p-5 p{
+    font-size:18px;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+
+.btn{
+    border-radius:30px;
+    padding:10px 20px;
+}
+
+/* ==========================
+   RODAPÉ
+========================== */
+
+footer{
+    margin-top:50px;
+    font-size:15px;
+}
